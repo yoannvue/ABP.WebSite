@@ -1113,7 +1113,8 @@
         "RAISMES AS": {
             "nomcourt": "RAISMES",
             "url": "/ligues/hdf/comites/0059/clubs/hdf0059167",
-            "logo": "https://competitions.ffbb.com/_next/static/media/club.3obq4sh8-mrx_.svg"
+            "logo": "/ressources/clubs/RAISMES AS.png",
+            "commune": "Raismes"
         },
         "RONCHIN B C": {
             "nomcourt": "RONCHIN B C",
