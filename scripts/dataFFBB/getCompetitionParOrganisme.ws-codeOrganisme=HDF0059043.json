@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 200000002898573,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX LOISIRS",
+    "sexe": "X",
+    "categorie": {
+      "id": 1005,
+      "code": "SE",
+      "libelle": "Seniors"
+    },
+    "code": "AMILOISIRS",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-11T09:43:55.21",
+    "modification": "2026-10-06T10:19:24.453",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057364,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897259,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX SENIORS MASCULINS",
+    "sexe": "M",
+    "categorie": {
+      "id": 1005,
+      "code": "SE",
+      "libelle": "Seniors"
+    },
+    "code": "AMISM",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-22T09:29:18.99",
+    "modification": "2026-09-16T15:45:07.977",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054540,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897270,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U11 MIXTE",
+    "sexe": "X",
+    "categorie": {
+      "id": 1007,
+      "code": "U11",
+      "libelle": "U11"
+    },
+    "code": "AMIU11M",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-22T10:56:18.2",
+    "modification": "2026-10-01T10:02:19.717",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054551,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897173,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U13 FEMININS",
+    "sexe": "F",
+    "categorie": {
+      "id": 1008,
+      "code": "U13",
+      "libelle": "U13"
+    },
+    "code": "AMIU13F",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-18T13:09:05.027",
+    "modification": "2026-10-01T10:08:24.983",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054363,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897177,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U13 MASCULIN",
+    "sexe": "M",
+    "categorie": {
+      "id": 1008,
+      "code": "U13",
+      "libelle": "U13"
+    },
+    "code": "AMIU13M",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-18T13:12:23.457",
+    "modification": "2026-09-11T13:18:26.187",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054367,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897176,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U15 MASCULINS",
+    "sexe": "M",
+    "categorie": {
+      "id": 1000,
+      "code": "U15",
+      "libelle": "U15"
+    },
+    "code": "AMIU15M",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-18T13:11:08.417",
+    "modification": "2026-09-17T08:56:57.353",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054366,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897261,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U18 MASCULINS",
+    "sexe": "M",
+    "categorie": {
+      "id": 200000002672885,
+      "code": "U18",
+      "libelle": "U18"
+    },
+    "code": "AMIU18M",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-06-22T09:39:00.107",
+    "modification": "2026-09-09T14:37:09.693",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003054542,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898574,
+    "idCompetitionPere": null,
+    "nom": "AMICAUX U9 MIXTES",
+    "sexe": "X",
+    "categorie": {
+      "id": 1004,
+      "code": "U9",
+      "libelle": "U9"
+    },
+    "code": "AMIU9",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "PLAT",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": null,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-11T09:54:05.4",
+    "modification": "2026-09-11T11:45:21.197",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057365,
+        "nom": "Poule A"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897937,
+    "idCompetitionPere": null,
+    "nom": "Départementale féminine U11 - Division 8",
+    "sexe": "F",
+    "categorie": {
+      "id": 1007,
+      "code": "U11",
+      "libelle": "U11"
+    },
+    "code": "DFU11-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 34,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-07-15T16:20:12.753",
+    "modification": "2026-08-14T10:43:18.307",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003056096,
+        "nom": "Poule A PBDSD4"
+      },
+      {
+        "id": 200000003056097,
+        "nom": "Poule A PBDSD5"
+      },
+      {
+        "id": 200000003056098,
+        "nom": "Poule A PBDSD6"
+      },
+      {
+        "id": 200000003056099,
+        "nom": "Poule B PBDSD6"
+      },
+      {
+        "id": 200000003056100,
+        "nom": "Poule C PBDSD6"
+      },
+      {
+        "id": 200000003056101,
+        "nom": "Poule D PBDSD6"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898508,
+    "idCompetitionPere": null,
+    "nom": "Départementale féminine U13 - Division 2",
+    "sexe": "F",
+    "categorie": {
+      "id": 1008,
+      "code": "U13",
+      "libelle": "U13"
+    },
+    "code": "DFU13-2",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 32,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-06T13:37:14.943",
+    "modification": "2026-09-02T10:42:17.493",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057167,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003057168,
+        "nom": "Poule B"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898531,
+    "idCompetitionPere": null,
+    "nom": "Départementale féminine U15 - Division 8",
+    "sexe": "F",
+    "categorie": {
+      "id": 1000,
+      "code": "U15",
+      "libelle": "U15"
+    },
+    "code": "DFU15-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 28,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-08T18:50:55.543",
+    "modification": "2026-09-02T11:22:47.66",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057244,
+        "nom": "SD4-A"
+      },
+      {
+        "id": 200000003057245,
+        "nom": "SD4-B"
+      },
+      {
+        "id": 200000003057246,
+        "nom": "SD5-A"
+      },
+      {
+        "id": 200000003057247,
+        "nom": "SD6-A"
+      },
+      {
+        "id": 200000003057248,
+        "nom": "SD6-B"
+      },
+      {
+        "id": 200000003057249,
+        "nom": "SD6-C"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898504,
+    "idCompetitionPere": null,
+    "nom": "Départementale féminine U18 - Division 2",
+    "sexe": "F",
+    "categorie": {
+      "id": 200000002672885,
+      "code": "U18",
+      "libelle": "U18"
+    },
+    "code": "DFU18-2",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 22,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-06T10:45:48.08",
+    "modification": "2026-09-26T17:19:54.767",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057151,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003057152,
+        "nom": "Poule B"
+      },
+      {
+        "id": 200000003057153,
+        "nom": "Poule C"
+      },
+      {
+        "id": 200000003057154,
+        "nom": "Poule D"
+      },
+      {
+        "id": 200000003057155,
+        "nom": "Poule E"
+      },
+      {
+        "id": 200000003057156,
+        "nom": "Poule F"
+      },
+      {
+        "id": 200000003057157,
+        "nom": "Poule G"
+      },
+      {
+        "id": 200000003057158,
+        "nom": "Poule H"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898939,
+    "idCompetitionPere": null,
+    "nom": "Départementale féminine U9 - Division 8",
+    "sexe": "F",
+    "categorie": {
+      "id": 1004,
+      "code": "U9",
+      "libelle": "U9"
+    },
+    "code": "DFU9-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": 38,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-26T15:07:10.517",
+    "modification": "2026-10-08T19:10:42.477",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003058152,
+        "nom": "Poule A SD5"
+      },
+      {
+        "id": 200000003058153,
+        "nom": "Poule B SD5"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897898,
+    "idCompetitionPere": null,
+    "nom": "Départementale masculine seniors - Division 2",
+    "sexe": "M",
+    "categorie": {
+      "id": 1005,
+      "code": "SE",
+      "libelle": "Seniors"
+    },
+    "code": "DM2",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 5,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-07-14T19:36:02.963",
+    "modification": "2026-09-26T17:18:02.957",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003056033,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003056034,
+        "nom": "Poule B"
+      },
+      {
+        "id": 200000003056035,
+        "nom": "Poule C"
+      },
+      {
+        "id": 200000003056036,
+        "nom": "Poule D"
+      },
+      {
+        "id": 200000003056037,
+        "nom": "Poule E"
+      },
+      {
+        "id": 200000003056038,
+        "nom": "Poule F"
+      },
+      {
+        "id": 200000003056039,
+        "nom": "Poule G"
+      },
+      {
+        "id": 200000003056040,
+        "nom": "Poule H"
+      },
+      {
+        "id": 200000003056041,
+        "nom": "Poule I"
+      },
+      {
+        "id": 200000003056042,
+        "nom": "Poule J"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898527,
+    "idCompetitionPere": null,
+    "nom": "Départementale masculine U11 - Division 8",
+    "sexe": "M",
+    "categorie": {
+      "id": 1007,
+      "code": "U11",
+      "libelle": "U11"
+    },
+    "code": "DMU11-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 33,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-08T11:38:59.547",
+    "modification": "2026-08-14T10:42:37.517",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057224,
+        "nom": "Poule A PBDSD4"
+      },
+      {
+        "id": 200000003057225,
+        "nom": "Poule B PBDSD4"
+      },
+      {
+        "id": 200000003057226,
+        "nom": "Poule A PBDSD5"
+      },
+      {
+        "id": 200000003057227,
+        "nom": "Poule B PBDSD5"
+      },
+      {
+        "id": 200000003057228,
+        "nom": "Poule A PBDSD6"
+      },
+      {
+        "id": 200000003057229,
+        "nom": "Poule B PBDSD6"
+      },
+      {
+        "id": 200000003057230,
+        "nom": "Poule C PBDSD6"
+      },
+      {
+        "id": 200000003057231,
+        "nom": "Poule D PBDSD6"
+      },
+      {
+        "id": 200000003057232,
+        "nom": "Poule E PBDSD6"
+      },
+      {
+        "id": 200000003057233,
+        "nom": "Poule F PBDSD6"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898540,
+    "idCompetitionPere": null,
+    "nom": "Départementale masculine U13 - Division 8",
+    "sexe": "M",
+    "categorie": {
+      "id": 1008,
+      "code": "U13",
+      "libelle": "U13"
+    },
+    "code": "DMU13-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 31,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-10T07:43:00.083",
+    "modification": "2026-09-18T12:12:21.063",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057262,
+        "nom": "Poule A SD4"
+      },
+      {
+        "id": 200000003057263,
+        "nom": "Poule B SD4"
+      },
+      {
+        "id": 200000003057264,
+        "nom": "Poule A SD5"
+      },
+      {
+        "id": 200000003057265,
+        "nom": "Poule B SD5"
+      },
+      {
+        "id": 200000003057266,
+        "nom": "Poule C SD5"
+      },
+      {
+        "id": 200000003057267,
+        "nom": "Poule A SD6"
+      },
+      {
+        "id": 200000003057268,
+        "nom": "Poule B SD6"
+      },
+      {
+        "id": 200000003057269,
+        "nom": "Poule C SD6"
+      },
+      {
+        "id": 200000003057270,
+        "nom": "Poule D SD6"
+      },
+      {
+        "id": 200000003057271,
+        "nom": "Poule E SD6"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898488,
+    "idCompetitionPere": null,
+    "nom": "Départementale masculine U15 - Division 2",
+    "sexe": "M",
+    "categorie": {
+      "id": 1000,
+      "code": "U15",
+      "libelle": "U15"
+    },
+    "code": "DMU15-2",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 27,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-05T15:10:09.127",
+    "modification": "2026-09-02T10:40:49.053",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057117,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003057118,
+        "nom": "Poule B"
+      },
+      {
+        "id": 200000003057119,
+        "nom": "Poule C"
+      },
+      {
+        "id": 200000003057120,
+        "nom": "Poule D"
+      },
+      {
+        "id": 200000003057121,
+        "nom": "Poule E"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898466,
+    "idCompetitionPere": null,
+    "nom": "Départementale masculine U18 - Division 2",
+    "sexe": "M",
+    "categorie": {
+      "id": 200000002672885,
+      "code": "U18",
+      "libelle": "U18"
+    },
+    "code": "DMU18-2",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 47,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-05T11:08:31.697",
+    "modification": "2026-09-26T17:20:48.337",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003057069,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003057070,
+        "nom": "Poule B"
+      },
+      {
+        "id": 200000003057071,
+        "nom": "Poule C"
+      },
+      {
+        "id": 200000003057072,
+        "nom": "Poule D"
+      },
+      {
+        "id": 200000003057073,
+        "nom": "Poule E"
+      },
+      {
+        "id": 200000003057074,
+        "nom": "Poule F"
+      },
+      {
+        "id": 200000003057075,
+        "nom": "Poule G"
+      },
+      {
+        "id": 200000003057076,
+        "nom": "Poule H"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002898938,
+    "idCompetitionPere": null,
+    "nom": "Départementale mixte U9 - Division 8",
+    "sexe": "X",
+    "categorie": {
+      "id": 1004,
+      "code": "U9",
+      "libelle": "U9"
+    },
+    "code": "DXU9-8",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "ASC",
+    "classification": null,
+    "ordre": 39,
+    "emarqueV2": false,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-08-26T14:32:38.243",
+    "modification": "2026-10-09T11:13:29.06",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003058142,
+        "nom": "Poule F SD6"
+      },
+      {
+        "id": 200000003058143,
+        "nom": "Poule A SD6"
+      },
+      {
+        "id": 200000003058144,
+        "nom": "Poule B SD6"
+      },
+      {
+        "id": 200000003058145,
+        "nom": "Poule C SD6"
+      },
+      {
+        "id": 200000003058146,
+        "nom": "Poule D SD6"
+      },
+      {
+        "id": 200000003058147,
+        "nom": "Poule E SD6"
+      },
+      {
+        "id": 200000003058148,
+        "nom": "Poule A SD5"
+      },
+      {
+        "id": 200000003058149,
+        "nom": "Poule B SD5"
+      },
+      {
+        "id": 200000003058150,
+        "nom": "Poule A SD4"
+      },
+      {
+        "id": 200000003058151,
+        "nom": "Poule J"
+      }
+    ],
+    "classements": []
+  },
+  {
+    "id": 200000002897891,
+    "idCompetitionPere": null,
+    "nom": "Pré régionale masculine",
+    "sexe": "M",
+    "categorie": {
+      "id": 1005,
+      "code": "SE",
+      "libelle": "Seniors"
+    },
+    "code": "PRM",
+    "fils": [],
+    "saison": {
+      "id": 1037,
+      "code": "26-27",
+      "libelle": "Saison 2026-2027",
+      "debut": "01/07/2026",
+      "fin": "30/06/2027",
+      "actif": "true"
+    },
+    "typeCompetition": "DIV",
+    "liveStat": false,
+    "creationEnCours": false,
+    "publicationInternet": "AFF",
+    "classification": null,
+    "ordre": 2,
+    "emarqueV2": true,
+    "organisme": {
+      "id": 2084,
+      "libelle": "COMITE DU NORD DE BASKET-BALL",
+      "code": "0059"
+    },
+    "creation": "2026-07-14T11:53:52.26",
+    "modification": "2026-10-23T15:18:20.52",
+    "etat": "A",
+    "poules": [
+      {
+        "id": 200000003056017,
+        "nom": "Poule A"
+      },
+      {
+        "id": 200000003056018,
+        "nom": "Poule B"
+      },
+      {
+        "id": 200000003056019,
+        "nom": "Poule C"
+      },
+      {
+        "id": 200000003056020,
+        "nom": "Poule D"
+      },
+      {
+        "id": 200000003056021,
+        "nom": "Poule E"
+      },
+      {
+        "id": 200000003056022,
+        "nom": "Poule F"
+      },
+      {
+        "id": 200000003056023,
+        "nom": "Poule G"
+      },
+      {
+        "id": 200000003056024,
+        "nom": "Poule H"
+      }
+    ],
+    "classements": []
+  }
+]
